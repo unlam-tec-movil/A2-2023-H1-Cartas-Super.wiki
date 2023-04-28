@@ -22,15 +22,15 @@ Temporalmente voy a usar la wiki para crear las historias de usuario.
   * conecciones/relaciones: afiliación grupal, parientes.
   * imagen de perfil.
 
-
 ***
 
-**3) Agregar una carta a favoritos.**
+**3) Agregar/quitar una carta a favoritos.**
 - El usuario toca una carta en la galería.
 - La app muestra la información detallada de la carta.
 - El usuario toca el ícono del corazón.
 - El corazón pasa de sin relleno a con relleno.
 - La app agrega la carta a favoritos.
+- Si el usuario toca un corazón con relleno, este pasa a sin relleno y se quita la carta de favoritos.
 
 ***
 
