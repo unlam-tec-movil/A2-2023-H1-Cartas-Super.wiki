@@ -37,3 +37,11 @@ Temporalmente voy a usar la wiki para crear las historias de usuario.
 **4) Mostrar solamente las cartas favoritas.**
 - El usuario toca el botón favoritos en la pantalla de colecciones.
 - La app muestras solamente las cartas favoritas ordenadas por id.
+
+***
+
+**5) Iluminar las cartas obtenidas**
+* El usuario toca el botón coleccionables.
+- La app muestra la galería con todas las cartas.
+- Las cartas obtenidas se muestran con iluminación normal.
+- Las cartas que no posee el usuario se tienen que mostrar opacadas, con baja saturación o en escala de grises.
