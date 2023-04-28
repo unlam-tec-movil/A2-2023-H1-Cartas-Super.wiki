@@ -9,7 +9,7 @@ Temporalmente voy a usar la wiki para crear las historias de usuario.
 - La app muestra una galería con cada carta disponible.
 - La carta debe mostrar la siguiente información: imagen de perfil, nombre, id/número de carta.
 
-
+***
 
 **2) Acceder a la información detallada de la carta.**
 - El usuario toca una carta.
