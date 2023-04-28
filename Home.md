@@ -41,7 +41,15 @@ Temporalmente voy a usar la wiki para crear las historias de usuario.
 ***
 
 **5) Iluminar las cartas obtenidas**
-* El usuario toca el botón coleccionables.
+- El usuario toca el botón coleccionables.
 - La app muestra la galería con todas las cartas.
 - Las cartas obtenidas se muestran con iluminación normal.
 - Las cartas que no posee el usuario se tienen que mostrar opacadas, con baja saturación o en escala de grises.
+
+***
+
+**6) Buscar cartas por id/nombre en la pantalla de colecciones**
+- El usuario toca el botón colecciones.
+- La app muestra una galería con todas las cartas disponibles.
+- El usuario toca el botón o la barra de buscar carta.
+- Mientras que el usuario va ingresando el id o un nombre la app debe de modificar la galería para mostrar resultados parciales.
