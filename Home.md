@@ -21,3 +21,19 @@ Temporalmente voy a usar la wiki para crear las historias de usuario.
   * trabajo: profesión, base.
   * conecciones/relaciones: afiliación grupal, parientes.
   * imagen de perfil.
+
+
+***
+
+**3) Agregar una carta a favoritos.**
+- El usuario toca una carta en la galería.
+- La app muestra la información detallada de la carta.
+- El usuario toca el ícono del corazón.
+- El corazón pasa de sin relleno a con relleno.
+- La app agrega la carta a favoritos.
+
+***
+
+**4) Mostrar solamente las cartas favoritas.**
+- El usuario toca el botón favoritos en la pantalla de colecciones.
+- La app muestras solamente las cartas favoritas ordenadas por id.
