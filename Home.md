@@ -1,8 +1,8 @@
 Temporalmente voy a usar la wiki para crear las historias de usuario.
 
-## Historias de usuario
+# Historias de usuario
 
-# Coleccionables
+## Coleccionables
 
 1) Acceder a la pantalla coleccionables.
 - El usuario acciona el botón Coleccionables.
@@ -14,8 +14,8 @@ Temporalmente voy a usar la wiki para crear las historias de usuario.
 - La app abre la pantalla de información detallada de la carta.
 - La pantalla debe de mostrar la siguiente información: 
  * stats: inteligencia, fuerza, velocidad, durabilidad, poder, combate.
- * biografía: 
- * appearance
- * work
- * connections
- * image
+ * biografía: nombre completo, alter-egos, apodos, lugar de nacimiento, primera aparición, editorial, alineación.
+ * apariencia: género biológico, raza, altura, peso, color de ojos, color del cabello.
+ * trabajo: profesión, base.
+ * conecciones/relaciones: afiliación grupal, parientes.
+ * imagen de perfil.
